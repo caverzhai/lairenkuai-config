@@ -1,0 +1,8 @@
+{
+  "api": "https://backend-production-f2d600.up.railway.app",
+  "fallbacks": [
+    "https://backend-production-f2d600.up.railway.app"
+  ],
+  "notice": "来人快 App 服务器地址配置。更换域名时只改本文件，App 启动会自动跟随，无需重新发版。",
+  "updatedAt": "2026-12-09"
+}
